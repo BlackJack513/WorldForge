@@ -1,0 +1,24 @@
+{
+  "name": "island-workshop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "model": "node tools/run.mjs model",
+    "preview": "node tools/run.mjs preview",
+    "build": "node tools/run.mjs build",
+    "rebuild": "node tools/run.mjs rebuild",
+    "refresh": "node tools/run.mjs refresh",
+    "check": "node tools/run.mjs check",
+    "video": "node tools/run.mjs video",
+    "film": "node tools/run.mjs film",
+    "catalog": "node tools/catalog.mjs"
+  },
+  "dependencies": {
+    "mp4-muxer": "5.2.2",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "playwright-core": "1.55.1"
+  }
+}

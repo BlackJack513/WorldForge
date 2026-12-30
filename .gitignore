@@ -1,0 +1,7 @@
+node_modules/
+.tools/
+.checks/
+*.blend[0-9]*
+renders/
+*.pending.mp4
+backups/

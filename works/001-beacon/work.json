@@ -1,0 +1,18 @@
+{
+  "title": "北屿灯塔",
+  "subtitle": "North Shoal",
+  "description": "低多边形海岛微缩景观，沿栈桥登岛，绕行灯塔和守塔人小屋。",
+  "created": "2026-12-29",
+  "status": "已完成",
+  "view": {
+    "target": [0, 2.75, 0],
+    "offset": [8, 10.4, 20],
+    "height": 12.35,
+    "minWidth": 12.6,
+    "floor": -0.677,
+    "shadowSize": 13.6,
+    "detail": {"label":"近看灯室", "target":[-0.91,6.14,-0.36], "offset":[8,5,20], "zoom":2.58},
+    "flare": [-0.91,6.31,-0.36],
+    "seconds": 20
+  }
+}
