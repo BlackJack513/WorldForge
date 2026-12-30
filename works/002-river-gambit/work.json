@@ -1,0 +1,33 @@
+{
+  "title": "楚河金错",
+  "subtitle": "River Gambit",
+  "description": "三十二枚漆金棋子隔河列阵。七种纹饰围绕棋字展开，紫檀框以旧金回纹收角，河心远山下藏着一叶乌篷。",
+  "created": "2026-12-29",
+  "status": "已完成",
+  "archive": "https://github.com/BlackJack513/WorldForge/tree/main/works/002-river-gambit",
+  "film": {
+    "file": "showcase.mp4",
+    "frames": 3519,
+    "fps": 30,
+    "resolution": [1920, 1080],
+    "voice": "zh-CN-YunxiNeural",
+    "captions": "showcase.srt",
+    "timeline": "edit.blend"
+  },
+  "stage": "第十八轮 · 回纹棋枰与云希解说短片",
+  "updated": "2026-12-30",
+  "view": {
+    "dark": true,
+    "boardMotion": [17.32, 19.16],
+    "autoplay": false,
+    "target": [0, 0, 0],
+    "offset": [0, 24, 12],
+    "height": 19.6,
+    "minWidth": 19.2,
+    "floor": -0.51,
+    "shadowSize": 17,
+    "detail": {"label":"近看帅府九宫", "target":[0,0.28,7.7], "offset":[0,14,12], "zoom":3.65},
+    "overview": {"label":"俯看全盘", "target":[0,0,0], "offset":[0,30,0.01], "height":21.2,"minWidth":19.2},
+    "seconds": 36
+  }
+}
