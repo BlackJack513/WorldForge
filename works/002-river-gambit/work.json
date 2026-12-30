@@ -12,9 +12,12 @@
     "resolution": [1920, 1080],
     "voice": "zh-CN-YunxiNeural",
     "captions": "showcase.srt",
-    "timeline": "edit.blend"
+    "timeline": "orbit.blend",
+    "shots": 22,
+    "renderer": "ModernGL / Blender GLB",
+    "cameraPath": "source/orbit_path.py"
   },
-  "stage": "第十八轮 · 回纹棋枰与云希解说短片",
+  "stage": "第十九轮 · 绕枰 · 三维运镜版",
   "updated": "2026-12-30",
   "view": {
     "dark": true,

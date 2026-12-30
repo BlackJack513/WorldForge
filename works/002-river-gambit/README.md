@@ -18,11 +18,21 @@
 
 棋盘只在外框嵌细线，角落做短回纹。远山下的一叶乌篷，要靠近才能看到。
 
+## 三维运镜版
+
+![同一段运镜的三个时刻，镜头从仕字降至宫门](gallery/guard.png)
+
+从棋面的金字降到棋腰，沿着门狮、云纹和甲士绕拍。22 段镜头使用同一套三维模型。双子对照和单子赏纹采用临时摆位，首尾展示标准开局。全片 1 分 57 秒，1080p，30 帧，云希旁白与中文字幕。
+
+[下载 Blender 运镜工程](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/002-river-gambit/orbit.blend) · [镜头轨迹](source/orbit_path.py) · [上一版静帧剪辑存档](https://github.com/BlackJack513/WorldForge/tree/77bb434a75f20c86402724b9cd238900f2b60474/works/002-river-gambit)
+
+工程中的相机 60 逐帧记录机位和焦距，拖动时间线可看摆位和视角。成片由 ModernGL 逐帧投影 GLB 网格，再加入标题、字幕与配音。Blender 预演采用原工程灯光，外观与成片略有差异。仓库 MP4 经过码率压缩，保留完整时长和分辨率。
+
 ## 制作说明
 
 - [建模脚本](source/model.py)使用 Blender Python 与程序化网格。完整工程保留可编辑集合、材质和镜头。成对棋子的两翼共享网格，想改单枚造型可先让网格独立。仅作数字展示，未做实物开模验证。
-- [剪辑工程](edit.blend)请随同本目录下的 `film/stills` 与 `renders/edit` 一起下载。它使用各阶段 Blender 实际渲染的画面，通过视频序列编辑器的关键帧、叠化和切换展示纹饰。全盘开场和结尾使用最终棋盘，局部对照镜头来自各兵种定稿机位。
-- 在仓库根目录运行 `npm run film -- 002` 可用随附的图像、字卡和音轨生成成片。若只想改剪辑，请先另存工程，以免脚本重建时间线。早期对照稿、试渲和本地备份未公开，旧稿对照脚本需对应备份。
+- 使用 Python 3.12，安装 moderngl==5.12.0、glcontext==3.0.0、imageio-ffmpeg、NumPy 和 Pillow。设置 WORLDFORGE_PYTHON 指向 Python，可在 Windows 下使用支持 OpenGL 3.3 和四倍多重采样的设备运行 `npm run film -- 002`。配音和字幕素材位于 `renders/edit`。如修改了 [镜头轨迹](source/orbit_path.py)，可从作品目录执行 `blender -b scene.blend -P source/orbit_scene.py` 重建运镜工程。请先另存手动修改过的文件。
+- [旧版剪辑工程](edit.blend)使用 `film/stills` 与 `renders/edit` 下的素材。历史试稿与本地备份不在仓库内。
 - 中文解说稿见 [narration.json](source/narration.json)，最后一列用于多音字校读。微软云希合成普通话旁白，无背景音乐。字体采用华文新魏、华文行楷、华文楷体、微软雅黑与 Georgia，未分发字体文件。重新生成字形和字幕需要本机安装对应字体。字体及语音服务按各自条款使用。
 - 若需重新配音，另行安装 Python 3.12、edge-tts、imageio-ffmpeg、NumPy 和 Pillow，依次运行 `source/narrate.py`、`source/soundtrack.py`、`source/plates.py`，再从仓库根目录出片。第一步会把解说文稿交给微软合成。
 - 离线预览在全盘转动时用模型俯视贴图简化微雕，停止或放大后恢复。Three.js 的 MIT 许可保留在网页中。

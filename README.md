@@ -4,7 +4,7 @@
 
 ## 002　楚河金错 · River Gambit
 
-[观看云希解说版 MP4](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/002-river-gambit/showcase.mp4)　·　[下载离线预览 ZIP](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/002-river-gambit/offline.zip)　·　[七种棋子图鉴](works/002-river-gambit/)　·　[Blender 工程](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/002-river-gambit/scene.blend)　·　[GLB](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/002-river-gambit/model.glb)
+[观看三维运镜版 MP4（云希解说）](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/002-river-gambit/showcase.mp4)　·　[下载离线预览 ZIP](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/002-river-gambit/offline.zip)　·　[七种棋子图鉴](works/002-river-gambit/)　·　[Blender 运镜工程](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/002-river-gambit/orbit.blend)　·　[开局工程](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/002-river-gambit/scene.blend)　·　[GLB](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/002-river-gambit/model.glb)
 
 [![楚河金错 · 标准开局](works/002-river-gambit/gallery/board.jpg)](works/002-river-gambit/)
 
