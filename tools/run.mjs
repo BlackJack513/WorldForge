@@ -45,7 +45,9 @@ switch(task){
     break
   case 'film':
     backup('showcase.mp4')
-    bpy('tools/film.py')
+    if(existsSync(file('source/film.py')))
+      bpy(file('source/film.py'),false)
+    else bpy('tools/film.py')
     node('verify-film')
     break
   default: throw Error('未知任务 '+task)
