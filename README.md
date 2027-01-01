@@ -47,6 +47,18 @@
 - **离线**　选「存为离线版」可单独保存一件完整互动作品。选「工程」下载对应的 Blender 源文件。左键旋转，滚轮缩放，右键平移。住宅和宿舍建议用桌面设备。大型工程不必整仓克隆。
 - **视频**　001 和 002 继续保留原有 MP4，002 另附 [SRT 字幕](works/002-river-gambit/showcase.srt)。003、004 主要提供模型和交互源码。004 附 75 镜拍摄工程与分镜。
 
+### 只取一件作品
+
+只想看模型时，使用上面的展厅即可。如果要在 Git 中修改某一件作品，可以先用稀疏检出取回指定目录。以下命令只取 004 及其预览工具，替换最后一个目录就能换作品。不要在稀疏检出时重新生成全仓目录。
+
+```sh
+git clone --depth=1 --filter=blob:none --sparse https://github.com/BlackJack513/WorldForge.git
+cd WorldForge
+git sparse-checkout set tools viewer works/004-our-courtyard
+```
+
+这会在本机保存所选文件和部分 Git 对象。当前发布只覆盖作品页列出的文件。本地原图、创作历史、剪辑素材和缓存未包含在 003、004 的公开版本内。
+
 ## 本地维护
 
 安装 Node.js 20.11+，在根目录运行 `npm ci`。设置 `BLENDER` 指向 Blender 4.5、`CHROME` 指向 Chrome 或 Edge。修改前请另存工程，保留命名和层级。
