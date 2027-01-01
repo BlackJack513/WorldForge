@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} · {{id}}</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;overflow:hidden;color:#163e4b;font:14px system-ui,'Microsoft YaHei',sans-serif;background:radial-gradient(ellipse at 35% 17%,#fff7db 0,transparent 54%),linear-gradient(145deg,#c2e6ea,#afd4db 62%,#8bbac9)}
+canvas{display:block;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+header,footer,aside{position:fixed;transition:opacity .25s;user-select:none}
+header{left:4vw;top:6vh;pointer-events:none}
+small{font-size:11px;letter-spacing:.23em;font-weight:700}
+small:before{content:'';display:inline-block;width:21px;height:3px;background:#df5838;vertical-align:middle;margin-right:10px}
+h1{font-family:'Songti SC',SimSun,serif;letter-spacing:.12em;font-size:clamp(25px,3vw,46px);margin:10px 0}
+footer{bottom:4vh;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:5px;background:#fffffff0;padding:6px;border-radius:40px;box-shadow:0 6px 30px #16415124;white-space:nowrap}
+button{border:0;background:transparent;color:inherit;border-radius:28px;min-width:40px;height:40px;font:inherit;cursor:pointer;display:flex;gap:7px;align-items:center;justify-content:center}
+button:hover{background:#e1eff1}button:focus-visible{outline:2px solid coral}
+#play{color:white;background:#183f4a;padding:0 16px}
+#play:hover{background:#2f5e68}
+svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;width:19px;height:19px}
+i{width:1px;background:#d7e2e2;height:19px}
+aside{right:4vw;top:6vh;font-size:12px;line-height:2;text-align:right}
+#err{position:fixed;top:45%;text-align:center;width:100%}
+.clean :is(header,footer,aside){opacity:0;pointer-events:none}
+.clean canvas{cursor:none}
+:root[data-dark] body{background:radial-gradient(ellipse at 45% 28%,#30464a,#101d21 75%)}
+:root[data-dark] :is(header,aside){color:#fff3d7;text-shadow:0 1px 5px #100900,0 0 12px #170b06}
+:root[data-dark] small:before{background:#e7ad55}
+:root[data-dark] header{left:3vw;top:4vh}
+:root[data-dark] h1{font-size:clamp(23px,2.45vw,36px)}
+:root[data-dark] aside{top:4vh;right:3vw}
+@media(prefers-reduced-motion:reduce){header,footer,aside{transition:none}}
+@media(max-width:680px){aside{display:none}header{left:6vw;top:4vh}button{min-width:34px}footer{gap:2px}}
+</style>
+<header><small>{{subtitle}}　/　{{id}}</small><h1>{{title}}</h1></header>
+<aside>拖动旋转　·　滚轮缩放　·　右键平移<br>空格键播放或暂停　·　H 隐藏或显示界面</aside>
+<div id="err">正在加载场景…</div>
+<footer>
+<button id="play" title="自动环绕一周用时 {{seconds}} 秒（空格键）">环绕</button>
+<button id="home" title="回到初始视角" aria-label="复位"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8M5 10v10h5v-6h4v6h5V10"/></svg></button>
+<button id="detail" title="{{detail}}" aria-label="{{detail}}"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg></button>
+<template id="overview-template"><button id="overview"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg></button></template>
+<i></i>
+<button id="hide" title="隐藏界面，轻点画面或按 H 恢复" aria-label="隐藏界面"><svg viewBox="0 0 24 24"><path d="M3 3l18 18M10 5q7-1 12 7l-3 4M6 6l-4 6q6 10 15 5M10 10a3 3 0 0 0 4 4"/></svg></button>
+<button id="full" title="切换全屏" aria-label="切换全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+</footer>
+<script id="view" type="application/json">/*VIEW*/</script>
+<script id="asset" type="application/octet-stream">/*MODEL*/</script>
+<script>/*VIEWER*/</script>
+</html>
