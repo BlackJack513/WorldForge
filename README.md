@@ -4,7 +4,9 @@
 
 ## 004　两个人的家 · A Home for Two
 
-[参观与建模说明](works/004-our-courtyard/) · [全屋平面图](works/004-our-courtyard/plan.png) · [Blender 工程](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/004-our-courtyard/scene.blend) · [动画 GLB](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/004-our-courtyard/animated.glb) · [知秋](works/004-our-courtyard/#知秋--流霜)
+[下载轻量看房入口 · 约 75 KB](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/004-our-courtyard/WorldForge.html)　·　[使用方式](works/004-our-courtyard/#按需看房)
+
+[参观与建模说明](works/004-our-courtyard/) · [全屋平面图](works/004-our-courtyard/plan.png) · [Blender 工程](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/004-our-courtyard/scene.blend) · [动画 GLB](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/004-our-courtyard/animated.glb) · [知秋](works/004-our-courtyard/character/)
 
 [![两个人的家 · 池畔](works/004-our-courtyard/cover.png)](works/004-our-courtyard/)
 

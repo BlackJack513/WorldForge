@@ -2,7 +2,13 @@
 
 [全屋工程](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/004-our-courtyard/scene.blend) · [静态 GLB](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/004-our-courtyard/model.glb) · [动画 GLB](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/004-our-courtyard/animated.glb) · [平面图](plan.png) · [影片工程](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/004-our-courtyard/tour.blend)
 
-[按需查看说明](../../README.md) · 建模源码在 source，别墅互动源码在 viewer。
+## 按需看房
+
+1. [保存 WorldForge.html](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/004-our-courtyard/WorldForge.html) 后双击打开。如果浏览器显示源码，用 Ctrl+S 保存为 .html。也可以在[文件页](WorldForge.html)点 Download raw file。
+2. 点「在线查看」。入口按需从 GitHub 载入住宅（约 79 MB）或角色（约 53 MB），在浏览器内校验文件后展示。适合支持 WebGL 2 的桌面 Chrome 和 Edge。只浏览时不需要 Git、Blender 或完整仓库。
+3. 返回展厅会卸载当前画面，浏览器可能保留临时数据。只有主动点「存为离线版」或「工程」才会保存大文件。离线版内含模型和交互，可直接双击。入口使用发布时的固定版本，更新时请重新下载入口。
+
+建模源码在 source，别墅互动源码在 viewer。
 
 ![朝向泳池的客厅、电竞房和主卧](cover.png)
 
