@@ -2,6 +2,8 @@
 
 [Blender 工程](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/003-dormitory/scene.blend) · [交换模型 GLB](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/works/003-dormitory/model.glb) · [建模脚本](source/model.py)
 
+[下载模型展厅](https://raw.githubusercontent.com/BlackJack513/WorldForge/main/WorldForge.html)，双击后选择「十万人宿舍 → 在线查看」。
+
 ![地下一层的万人食堂](cover.png)
 
 从中庭输入床号，找一找第 100,000 张床。北、西、南、东四区各有五排，每排分内外两面，每面 50 层，每层 50 铺。
