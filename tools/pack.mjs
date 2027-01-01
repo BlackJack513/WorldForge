@@ -5,8 +5,8 @@ const {id,meta,file}=select()
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const [template, glb, js, license] = await Promise.all([
   readFile('viewer/index.html','utf8'), readFile(file('model.glb')),
-  build({entryPoints:['viewer/main.js'],bundle:true,minify:true,write:false,format:'iife'}),
-  readFile('node_modules/three/LICENSE','utf8')
+  build({entryPoints:[meta.view.villa?'viewer/villa.js':meta.view.dorm?'viewer/dorm.js':'viewer/main.js'],bundle:true,minify:true,write:false,format:'iife'}),
+  readFile(new URL('../LICENSE',import.meta.resolve('three')),'utf8')
 ])
 if (glb.toString('ascii',0,4) !== 'glTF') throw Error('Expected a binary glTF file')
 const fields={title:meta.title,id,subtitle:meta.subtitle.toUpperCase(),seconds:String(meta.view.seconds),detail:meta.view.detail?.label||'特写'}

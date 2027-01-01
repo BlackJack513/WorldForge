@@ -20,7 +20,7 @@ const text=[
   '| 编号 | 作品 | 创建日期 | 状态 | 内容 | 图片 | 预览 | 源文件 | 视频 |',
   '| --- | --- | --- | --- | --- | --- | --- | --- | --- |',
   ...works.map(row),'',
-  '[创作规范](创作规范.md) · [使用说明](README.md)','',
+  '[使用说明](README.md)','',
   '<!-- 由 npm run catalog 从 works/*/work.json 和实际文件生成。请修改作品元数据，勿直接编辑本表。 -->',''
 ].join('\n')
 writeFileSync(join(root,'作品目录.md'),text)

@@ -1,0 +1,345 @@
+{
+  "title": "十万人宿舍",
+  "subtitle": "Dormitory 100,000",
+  "created": "2026-12-30",
+  "status": "已完成",
+  "description": "十万床位可按号定位。地下一层的万人食堂设四个餐区、一千张十人桌，中央厨房顶着一碗巨型拉面。",
+  "view": {
+    "dark": true,
+    "dorm": true,
+    "autoplay": false,
+    "seconds": 60,
+    "target": [
+      0,
+      10,
+      -3
+    ],
+    "offset": [
+      15,
+      34,
+      55
+    ],
+    "height": 90,
+    "minWidth": 90,
+    "floor": -2,
+    "shadowSize": 220,
+    "detail": {
+      "label": "查看床位",
+      "target": [
+        1.2,
+        53.15,
+        -62.39
+      ],
+      "offset": [
+        0,
+        0.18,
+        2.27
+      ],
+      "zoom": 1
+    },
+    "overview": {
+      "label": "全楼鸟瞰",
+      "target": [
+        0,
+        61,
+        0
+      ],
+      "offset": [
+        132,
+        224,
+        190
+      ],
+      "height": 270,
+      "minWidth": 260
+    },
+    "stops": [
+      {
+        "label": "环线钟楼",
+        "target": [
+          0,
+          15,
+          0
+        ],
+        "offset": [
+          16,
+          5,
+          25
+        ]
+      },
+      {
+        "label": "万人食堂",
+        "target": [
+          0,
+          -25,
+          0
+        ],
+        "offset": [
+          0,
+          8,
+          44
+        ],
+        "fov": 63,
+        "dining": true
+      },
+      {
+        "label": "万席俯瞰",
+        "target": [
+          0,
+          -34,
+          0
+        ],
+        "offset": [
+          0,
+          197,
+          6
+        ],
+        "fov": 64,
+        "dining": true,
+        "plan": true
+      },
+      {
+        "label": "A 区餐桌",
+        "target": [
+          -33.2,
+          -33,
+          -22.45
+        ],
+        "offset": [
+          2.33,
+          1.82,
+          3.87
+        ],
+        "fov": 60,
+        "dining": true
+      },
+      {
+        "label": "千桌长廊",
+        "target": [
+          -30,
+          -31,
+          18
+        ],
+        "offset": [
+          12,
+          10,
+          19
+        ],
+        "fov": 64,
+        "dining": true
+      },
+      {
+        "label": "热餐窗口",
+        "target": [
+          -36.58,
+          -31.27,
+          -87.01
+        ],
+        "offset": [
+          1.4,
+          0.38,
+          7.94
+        ],
+        "fov": 62,
+        "dining": true
+      },
+      {
+        "label": "食堂直达梯",
+        "target": [
+          -35.23,
+          -31,
+          -37.85
+        ],
+        "offset": [
+          1.8,
+          3.72,
+          12.4
+        ],
+        "fov": 66,
+        "dining": true
+      },
+      {
+        "label": "首层火锅街",
+        "target": [
+          -34,
+          2,
+          -44
+        ],
+        "offset": [
+          -6,
+          19,
+          25
+        ]
+      },
+      {
+        "label": "夜宵档口",
+        "target": [
+          -52,
+          2,
+          -19
+        ],
+        "offset": [
+          15,
+          8,
+          4
+        ]
+      },
+      {
+        "label": "篮球与泳池",
+        "target": [
+          35,
+          1,
+          -43
+        ],
+        "offset": [
+          0,
+          27,
+          20
+        ]
+      },
+      {
+        "label": "影院与街机",
+        "target": [
+          44,
+          3,
+          -20
+        ],
+        "offset": [
+          1,
+          8,
+          16
+        ]
+      },
+      {
+        "label": "洗衣与浴场",
+        "target": [
+          -35,
+          2,
+          43
+        ],
+        "offset": [
+          -4,
+          26,
+          -22
+        ]
+      },
+      {
+        "label": "喷泉花园",
+        "target": [
+          -45,
+          1,
+          19
+        ],
+        "offset": [
+          -7,
+          10,
+          -12
+        ]
+      },
+      {
+        "label": "共享办公",
+        "target": [
+          35,
+          2,
+          43
+        ],
+        "offset": [
+          -6,
+          23,
+          -21
+        ]
+      },
+      {
+        "label": "快递驿站",
+        "target": [
+          44,
+          2,
+          19
+        ],
+        "offset": [
+          -4,
+          9,
+          -12
+        ]
+      },
+      {
+        "label": "空中连廊",
+        "target": [
+          0,
+          46,
+          -57
+        ],
+        "offset": [
+          40,
+          14,
+          35
+        ]
+      },
+      {
+        "label": "天井俯瞰",
+        "target": [
+          0,
+          12,
+          0
+        ],
+        "offset": [
+          7,
+          116,
+          19
+        ]
+      },
+      {
+        "label": "云端电竞馆",
+        "target": [
+          0,
+          67,
+          -46
+        ],
+        "offset": [
+          3,
+          13,
+          24
+        ]
+      },
+      {
+        "label": "乒乓与台球",
+        "target": [
+          -46,
+          67,
+          0
+        ],
+        "offset": [
+          24,
+          13,
+          -3
+        ]
+      },
+      {
+        "label": "空中图书馆",
+        "target": [
+          0,
+          67,
+          46
+        ],
+        "offset": [
+          -3,
+          13,
+          -24
+        ]
+      },
+      {
+        "label": "社区服务站",
+        "target": [
+          46,
+          67,
+          0
+        ],
+        "offset": [
+          -24,
+          13,
+          3
+        ]
+      }
+    ]
+  },
+  "archive": "https://github.com/BlackJack513/WorldForge/tree/main/works/003-dormitory"
+}

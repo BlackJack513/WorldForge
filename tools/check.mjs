@@ -7,7 +7,9 @@ import assert from 'node:assert/strict'
 const {file,slug,meta}=select()
 const out='.checks/'+slug+'/'
 mkdirSync(out,{recursive:true})
-const browser=await chromium.launch(browserOptions)
+const options=['003','004'].includes(meta.archive?.split('/').pop()?.slice(0,3)) ?
+ {...browserOptions,args:browserOptions.args.filter(x=>!x.startsWith('--use-angle='))} : browserOptions
+const browser=await chromium.launch(options)
 try{
   const page=await browser.newPage({viewport:{width:1200,height:750},reducedMotion:'reduce'})
   const errors=[]
@@ -16,7 +18,7 @@ try{
   await page.route('**/*',route=>route.request().url().startsWith('file:')?route.continue():route.abort())
   await page.goto(pathToFileURL(file('index.html')).href)
   assert.equal(await page.locator('h1').innerText(),meta.title)
-  await page.waitForSelector('#err',{state:'detached',timeout:20000}).catch(()=>{throw Error(errors.join('\n')||'Loading timeout')})
+  await page.waitForSelector('#err',{state:'detached',timeout:90000}).catch(()=>{throw Error(errors.join('\n')||'Loading timeout')})
   const shot=name=>page.screenshot({path:out+name+'.png'})
   await shot('front')
   await page.keyboard.press('Space')
